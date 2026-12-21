@@ -17,7 +17,7 @@ Data Analyst based in Hyderabad, India. Most analysts report what happened — I
 
 ## Featured work
 
-- **[Data-Analytics-](https://github.com/suryakushal-ganti/Data-Analytics-)** — end-to-end data analytics platform: FastAPI backend with AI agents (profiling, connectors) and a Next.js + ECharts frontend
+- **[ai-data-analytics-platform](https://github.com/suryakushal-ganti/ai-data-analytics-platform)** — end-to-end data analytics platform: FastAPI backend with AI agents (profiling, connectors) and a Next.js + ECharts frontend
 - **CRM Kanban Dashboard** — clean-room personal rebuild in progress: drag-and-drop deal pipelines, weighted forecasting, funnel reports and a Postgres/Supabase schema design with row-level security
 - More personal projects coming: marketing-spend dashboard, lead automation demo, AI transcript quality-gating demo
 
