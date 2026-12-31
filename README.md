@@ -17,9 +17,9 @@ Data Analyst based in Hyderabad, India. Most analysts report what happened — I
 
 ## Featured work
 
-- **[ai-data-analytics-platform](https://github.com/suryakushal-ganti/ai-data-analytics-platform)** — end-to-end data analytics platform: FastAPI backend with AI agents (profiling, connectors) and a Next.js + ECharts frontend
-- **CRM Kanban Dashboard** — clean-room personal rebuild in progress: drag-and-drop deal pipelines, weighted forecasting, funnel reports and a Postgres/Supabase schema design with row-level security
-- More personal projects coming: marketing-spend dashboard, lead automation demo, AI transcript quality-gating demo
+- **CRM — Revenue Operating System** — a CRM companies can own, adapt and scale without paying per seat forever: deal-risk scoring, forecast, dedupe/merge, stage gates, audit trail and a RevOps hygiene score with a ranked fix queue. [Live demo](https://suryakushal-ganti.github.io/crm-kanban-dashboard/) · [Code](https://github.com/suryakushal-ganti/crm-kanban-dashboard)
+- **Channel Performance Dashboard — Budget Decision Engine** — where should the next rupee go? Budget optimizer, attribution disagreement, anomaly actions and an incrementality readout that prices the next step per channel (scale / hold / cut). [Live demo](https://suryakushal-ganti.github.io/marketing-spend-finance-dashboard/) · [Code](https://github.com/suryakushal-ganti/marketing-spend-finance-dashboard)
+- **AI Data Analytics Platform** — ask business questions, get governed answers: a semantic metric registry defines every metric once, guardrails validate every query, and ungoverned questions are refused with a reason instead of guessed. [Code](https://github.com/suryakushal-ganti/ai-data-analytics-platform)
 
 > Personal projects here use fictional demo data. Design thinking — schema, SQL, workflows — is mine; no employer code or data is published.
 
