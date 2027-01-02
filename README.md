@@ -33,6 +33,7 @@ Data Analyst based in Hyderabad, India. Most analysts report what happened — I
 ## Connect
 
 - LinkedIn: https://www.linkedin.com/in/suryakushal-ganti/
+- Portfolio: https://suryakushal.com
 - Location: Hyderabad, India
 
 ---
